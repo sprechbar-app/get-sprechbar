@@ -1,0 +1,11 @@
+{
+  "name": "sprechbar",
+  "owner": { "name": "Sprechbar", "url": "https://sprechbar.app" },
+  "plugins": [
+    {
+      "name": "get-sprechbar",
+      "source": "./",
+      "description": "Get Sprechbar and connect your own AI key to it, safely."
+    }
+  ]
+}

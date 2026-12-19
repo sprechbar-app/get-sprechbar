@@ -1,0 +1,9 @@
+{
+  "name": "get-sprechbar",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "description": "Get Sprechbar (B1 German speaking exam app) and connect your own Claude, OpenAI, Gemini or Grok key, without the key ever passing through the chat.",
+  "author": { "name": "Sprechbar", "url": "https://sprechbar.app" },
+  "homepage": "https://sprechbar.app/cloud-ai/",
+  "keywords": ["german", "b1", "language-learning", "goethe", "api-key"]
+}
