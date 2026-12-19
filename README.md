@@ -45,6 +45,10 @@ In Claude on the web, desktop or mobile, it runs nothing: it gives you the same 
 
 **What it never does:** ask for your API key, read your clipboard, run a command with your key, write files, or send anything to Sprechbar or anyone else. You copy the key at your provider and paste it in Sprechbar, which stores it in your iCloud Keychain. Links it shows: sprechbar.app, the App Store, and your chosen provider's console.
 
+## Privacy
+
+The skill collects, stores and sends no data. See the [Claude skill section of Sprechbar's privacy policy](https://sprechbar.app/privacy/#claude-skill).
+
 ## How the hand-off works
 
 The app registers the `sprechbar://` URL scheme:
