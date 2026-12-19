@@ -23,7 +23,7 @@ In Claude Code on a Mac, the skill can open the App Store, the provider's key pa
 
 ### Claude on the web and the desktop app
 
-1. Download [get-sprechbar.zip](https://sprechbar.app/downloads/get-sprechbar.zip).
+1. Download [get-sprechbar.zip](https://sprechbar.app/downloads/get-sprechbar.zip) (the `skills/get-sprechbar/` folder, zipped).
 2. In Claude, open **Settings › Capabilities**, and under **Skills** upload the zip.
 3. Ask Claude: "set up Sprechbar".
 
@@ -58,10 +58,9 @@ Chat apps usually make only `https` links clickable, so on the web the skill lin
 
 - `skills/get-sprechbar/SKILL.md`: the skill, the same for every Claude app.
 - `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`: Claude Code plugin and marketplace.
-- `build-zip.sh`: builds the upload zip (run inside the main Sprechbar repository, which serves it from sprechbar.app).
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Copyright 2026 Kyrylo Kozlov (Sprechbar). Licensed under the Apache License 2.0; see [LICENSE](LICENSE).
 
 Sprechbar is an independent app, not affiliated with or endorsed by the Goethe-Institut, telc gGmbH or ÖSD.
