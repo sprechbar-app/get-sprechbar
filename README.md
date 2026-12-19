@@ -29,6 +29,22 @@ In Claude Code on a Mac, the skill can open the App Store, the provider's key pa
 
 There, Claude runs in a cloud sandbox, not on your computer, so it gives you links to tap instead of opening apps.
 
+## What this skill runs, opens and sends
+
+The skill is one instruction file (`skills/get-sprechbar/SKILL.md`). It has no code, no MCP server and no hooks, and it makes no network requests of its own.
+
+**Commands**, only when Claude can run them on your own Mac (Claude Code), and each one announced first:
+
+- `uname -s`: checks whether Claude is running on a Mac.
+- `mdfind -onlyin /Applications "kMDItemCFBundleIdentifier == 'app.sprechbar.ios'"`: checks whether Sprechbar is installed.
+- `open "macappstore://apps.apple.com/app/id6832269549"`: opens Sprechbar's App Store page. You click Get yourself.
+- `open "<provider key page>"`: opens your AI provider's API key page in your browser (console.anthropic.com, platform.openai.com, aistudio.google.com or console.x.ai).
+- `open "sprechbar://setup-key?provider=<id>"`: opens the key setup in Sprechbar.
+
+In Claude on the web, desktop or mobile, it runs nothing: it gives you the same pages as links.
+
+**What it never does:** ask for your API key, read your clipboard, run a command with your key, write files, or send anything to Sprechbar or anyone else. You copy the key at your provider and paste it in Sprechbar, which stores it in your iCloud Keychain. Links it shows: sprechbar.app, the App Store, and your chosen provider's console.
+
 ## How the hand-off works
 
 The app registers the `sprechbar://` URL scheme:

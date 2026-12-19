@@ -1,6 +1,10 @@
 {
   "name": "sprechbar",
-  "owner": { "name": "Sprechbar", "url": "https://sprechbar.app" },
+  "description": "Sprechbar's Claude plugins: set up the Sprechbar B1 German speaking app with your own AI key.",
+  "owner": {
+    "name": "Sprechbar",
+    "url": "https://sprechbar.app"
+  },
   "plugins": [
     {
       "name": "get-sprechbar",
